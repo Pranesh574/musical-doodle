@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "author": "PRANESH Mugkundhan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp1", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_c4",
+      "top": 60,
+      "left": -220,
+      "attrs": { "color": "red", "label": "C4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_d4",
+      "top": 120,
+      "left": -220,
+      "attrs": { "color": "orange", "label": "D4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_e4",
+      "top": 180,
+      "left": -220,
+      "attrs": { "color": "yellow", "label": "E4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_f4",
+      "top": 240,
+      "left": -220,
+      "attrs": { "color": "green", "label": "F4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_g4",
+      "top": 300,
+      "left": -220,
+      "attrs": { "color": "blue", "label": "G4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_a4",
+      "top": 360,
+      "left": -220,
+      "attrs": { "color": "purple", "label": "A4" }
+    },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -20, "left": 260, "attrs": {} },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "rpot1",
+      "top": 130,
+      "left": 280,
+      "attrs": { "value": "512" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_lcd",
+      "top": 210,
+      "left": 280,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-buzzer", "id": "buzzer1", "top": 290, "left": 260, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led_note",
+      "top": 290,
+      "left": 160,
+      "attrs": { "color": "cyan" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_led",
+      "top": 360,
+      "left": 160,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "esp1:VIN", "lcd1:VDD", "red", [] ],
+    [ "esp1:VIN", "r_lcd:1", "red", [] ],
+    [ "r_lcd:2", "lcd1:A", "green", [] ],
+    [ "esp1:VIN", "rpot1:VCC", "red", [] ],
+    [ "esp1:GND.1", "lcd1:VSS", "black", [] ],
+    [ "esp1:GND.1", "lcd1:K", "black", [] ],
+    [ "esp1:GND.1", "rpot1:GND", "black", [] ],
+    [ "esp1:GND.1", "buzzer1:2", "black", [] ],
+    [ "esp1:GND.1", "r_led:2", "black", [] ],
+    [ "esp1:GND.1", "btn_c4:2.r", "black", [] ],
+    [ "esp1:GND.1", "btn_d4:2.r", "black", [] ],
+    [ "esp1:GND.1", "btn_e4:2.r", "black", [] ],
+    [ "esp1:GND.1", "btn_f4:2.r", "black", [] ],
+    [ "esp1:GND.1", "btn_g4:2.r", "black", [] ],
+    [ "esp1:GND.1", "btn_a4:2.r", "black", [] ],
+    [ "btn_c4:1.r", "esp1:D13", "red", [] ],
+    [ "btn_d4:1.r", "esp1:D12", "orange", [] ],
+    [ "btn_e4:1.r", "esp1:D14", "yellow", [] ],
+    [ "btn_f4:1.r", "esp1:D27", "green", [] ],
+    [ "btn_g4:1.r", "esp1:D26", "blue", [] ],
+    [ "btn_a4:1.r", "esp1:D25", "purple", [] ],
+    [ "rpot1:SIG", "lcd1:V0", "blue", [] ],
+    [ "esp1:D23", "lcd1:D4", "green", [] ],
+    [ "esp1:D22", "lcd1:D5", "green", [] ],
+    [ "esp1:D21", "lcd1:D6", "green", [] ],
+    [ "esp1:D19", "lcd1:D7", "green", [] ],
+    [ "esp1:D18", "lcd1:RS", "yellow", [] ],
+    [ "esp1:D5", "lcd1:E", "orange", [] ],
+    [ "esp1:D16", "buzzer1:1", "yellow", [] ],
+    [ "esp1:D17", "led_note:A", "blue", [] ],
+    [ "led_note:C", "r_led:1", "blue", [] ]
+  ],
+  "dependencies": {}
+}
