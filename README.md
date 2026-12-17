@@ -2,7 +2,7 @@
 
 An interactive 6-key musical button keyboard built on an **ESP32 DevKit V1** with a **16x2 LCD** display, **LED** indicator, and **buzzer** to play notes from **C4 to A4**, simulated in Wokwi.
 
-**Wokwi Simulation:** [https://wokwi.com/projects/483638509034578945](https://wokwi.com/projects/483638509034578945)
+[**Wokwi Simulation:**](https://wokwi.com/projects/483638509034578945)
 
 ---
 
